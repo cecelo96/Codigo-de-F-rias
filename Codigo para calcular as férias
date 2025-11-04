@@ -1,0 +1,12 @@
+# Exercício - Cálculo de Férias Proporcionais
+
+salario = float(input("Informe o salário mensal do trabalhador (em R$): "))
+
+meses_trabalhados = int(input("Informe o número de meses trabalhados: "))
+
+ferias_proporcionais = 0
+
+for mes in range(meses_trabalhados):
+    ferias_proporcionais += salario / 12
+
+print(f"\nFérias proporcionais: R$ {ferias_proporcionais:.2f}")
